@@ -128,32 +128,3 @@ Voľne dostupné príručky univerzitných extension programov a botanických z�
 | 10_ufifas_snake_plant.pdf | [University of Florida IFAS](https://sfyl.ifas.ufl.edu/media/sfylifasufledu/santa-rosa/docs/pdfs/demo-garden-5/Snake-Plant-revised.pdf) |
 | 11_monstera_deliciosa_guide.pdf | [Plant care guide](https://cdn.shopify.com/s/files/1/0690/6852/1784/files/Monstera_Deliciosa_Guide.pdf) |
 | 13_calathea_family_guide.pdf | [Plant care guide](https://cdn.shopify.com/s/files/1/0690/6852/1784/files/Calathea_Family_Guide.pdf) |
-
-## Scenár obhajoby
-
-1. Otvoriť katalóg, ukázať, že parametre kariet (svetlo, teplota, výška, čeľaď)
-   pochádzajú z ontológie (`/api/plants`).
-2. Sprievodca výberom: zadať 10 °C a rozptýlené svetlo → odporučí Svokrin jazyk,
-   s vysvetlením a kategóriami z ontológie.
-3. Poradca, pripravené otázky:
-   - „Aké svetlo potrebuje monstera a do akej čeľade patrí?" → odpoveď z ontológie
-   - „Ako často mám v zime polievať kaktusy?" → odpoveď z PDF (rozkliknúť zdroje)
-   - „Ktorá rastlina z ponuky znesie najnižšiu teplotu?" → prehľadový blok ontológie
-   - „Napíš mi recept na palacinky." → poradca odmietne, informácia nie je v zdrojoch
-4. Ukázať stavový riadok poradcu (184 kúskov, model) a prípadne ontológiu
-   v Protégé vrátane individuals a rastlín doplnených v zadaní 3.
-
-Časté otázky:
-
-- **Prečo nie je použitá vektorová databáza?** Pri 171 kúskoch je numpy matica
-  jednoduchšia aj rýchlejšia, vyhľadanie je jeden skalárny súčin na riadok.
-- **Ako je zapojená ontológia?** Trikrát: verbalizované axiómy v RAG indexe,
-  katalóg produktov a kategórie sprievodcu generované z jej tried a rozsahov.
-- **Prečo bge-m3?** Je multilingválny, slovenská otázka nájde relevantný text
-  aj v anglických PDF (cross-lingual retrieval).
-- **Prečo gemma3:4b?** Z porovnania lokálnych modelov (qwen2.5:7b,
-  qwen3:4b-instruct) mala jednoznačne najlepšiu slovenčinu. Pomáha aj nízka
-  teplota generovania 0.2.
-- **Limity:** kvalita slovenčiny závisí od malého lokálneho modelu, poradca nemá
-  pamäť konverzácie (každá otázka je samostatná) a nepoužíva OWL reasoner za
-  behu, ontológia je zapojená verbalizáciou a exportom kategórií.

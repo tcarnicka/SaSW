@@ -14,8 +14,17 @@
     <span data-filter="kaktusy">Kaktusy a sukulenty</span>
     <span data-filter="doplnky">Doplnky</span>
   </nav>
-  <div class="cart">Košík: <strong id="cart-count">0</strong></div>
+  <button id="cart-btn" class="cart" type="button">Košík: <strong id="cart-count">0</strong></button>
 </header>
+
+<div id="cart-panel" class="hidden">
+  <div class="cart-header">
+    <span>Tvoj košík</span>
+    <button id="cart-close" type="button">&times;</button>
+  </div>
+  <div id="cart-items"></div>
+  <div id="cart-total" class="hidden"></div>
+</div>
 
 <section class="hero">
   <h1>Izbové rastliny s rozumom</h1>

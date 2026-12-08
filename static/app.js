@@ -9,9 +9,69 @@ const form = document.getElementById("form");
 const input = document.getElementById("question");
 const send = document.getElementById("send");
 
-let cart = 0;
 let allPlants = [];
 let kategorie = null;
+
+/* košík */
+const cartBtn = document.getElementById("cart-btn");
+const cartPanel = document.getElementById("cart-panel");
+const cartClose = document.getElementById("cart-close");
+const cartItemsDiv = document.getElementById("cart-items");
+const cartTotal = document.getElementById("cart-total");
+const cartItems = {};
+
+function fmt(n) {
+  return n.toFixed(2).replace(".", ",");
+}
+
+function addToCart(nazov, cena) {
+  if (!cartItems[nazov]) cartItems[nazov] = { cena: cena, qty: 0 };
+  cartItems[nazov].qty += 1;
+  renderCart();
+}
+
+function renderCart() {
+  const names = Object.keys(cartItems);
+  cartCount.textContent = names.reduce((sum, n) => sum + cartItems[n].qty, 0);
+  cartItemsDiv.innerHTML = "";
+  if (names.length === 0) {
+    cartItemsDiv.innerHTML = '<p class="cart-empty">Košík je zatiaľ prázdny.</p>';
+    cartTotal.classList.add("hidden");
+    return;
+  }
+  let total = 0;
+  for (const n of names) {
+    const item = cartItems[n];
+    total += item.cena * item.qty;
+    const row = document.createElement("div");
+    row.className = "cart-item";
+    const nazov = document.createElement("span");
+    nazov.className = "nazov";
+    nazov.textContent = item.qty + "× " + n;
+    const suma = document.createElement("span");
+    suma.className = "suma";
+    suma.textContent = fmt(item.cena * item.qty) + " €";
+    const rm = document.createElement("button");
+    rm.type = "button";
+    rm.textContent = "×";
+    rm.title = "Odstrániť z košíka";
+    rm.addEventListener("click", () => {
+      delete cartItems[n];
+      renderCart();
+    });
+    row.append(nazov, suma, rm);
+    cartItemsDiv.appendChild(row);
+  }
+  cartTotal.textContent = "Spolu: " + fmt(total) + " €";
+  cartTotal.classList.remove("hidden");
+}
+
+cartBtn.addEventListener("click", () => {
+  if (cartPanel.classList.contains("hidden")) renderCart();
+  cartPanel.classList.toggle("hidden");
+});
+
+cartClose.addEventListener("click", () => cartPanel.classList.add("hidden"));
 
 const wTeplota = document.getElementById("w-teplota");
 const wSvetlo = document.getElementById("w-svetlo");
@@ -72,15 +132,15 @@ const ICONS = {
 /* ilustračné doplnky, nech má e-shop viac než jednu kategóriu */
 const DOPLNKY = [
   { nazov: "Terakotový kvetináč", popis: "Klasický kvetináč s odtokovým otvorom a podmiskou, priemer 14 cm.",
-    cena: "6,99", icon: "kvetinac", otazka: "Aký kvetináč a drenáž sú vhodné pre izbové rastliny?" },
+    cena: 6.99, icon: "kvetinac", otazka: "Aký kvetináč a drenáž sú vhodné pre izbové rastliny?" },
   { nazov: "Substrát pre kaktusy a sukulenty", popis: "Priepustná zmes s pieskom a perlitom, balenie 5 l.",
-    cena: "4,49", icon: "substrat", otazka: "Aký substrát potrebujú kaktusy a sukulenty?" },
+    cena: 4.49, icon: "substrat", otazka: "Aký substrát potrebujú kaktusy a sukulenty?" },
   { nazov: "Univerzálne hnojivo", popis: "Tekuté hnojivo pre izbové rastliny, 500 ml.",
-    cena: "5,99", icon: "hnojivo", otazka: "Ako často mám hnojiť izbové rastliny?" },
+    cena: 5.99, icon: "hnojivo", otazka: "Ako často mám hnojiť izbové rastliny?" },
 ];
 
 function price(plant) {
-  return (Math.round(plant.maxVyska * 0.25 + 4.75) - 0.01).toFixed(2).replace(".", ",");
+  return Math.round(plant.maxVyska * 0.25 + 4.75) - 0.01;
 }
 
 function baseCard(iconKey, nazov, cena, otazka) {
@@ -89,14 +149,11 @@ function baseCard(iconKey, nazov, cena, otazka) {
   card.innerHTML =
     '<div class="thumb">' + (ICONS[iconKey] || ICONS["listová rastlina"]) + "</div>" +
     "<h2></h2><div class='detail'></div>" +
-    '<div class="buy"><div><span class="price">' + cena + ' €</span><div class="stock">skladom</div></div>' +
+    '<div class="buy"><div><span class="price">' + fmt(cena) + ' €</span><div class="stock">skladom</div></div>' +
     '<button class="add">Do košíka</button></div>' +
     '<button class="ask">Opýtať sa poradcu</button>';
   card.querySelector("h2").textContent = nazov;
-  card.querySelector(".add").addEventListener("click", () => {
-    cart += 1;
-    cartCount.textContent = cart;
-  });
+  card.querySelector(".add").addEventListener("click", () => addToCart(nazov, cena));
   card.querySelector(".ask").addEventListener("click", () => {
     openChat();
     input.value = otazka;
