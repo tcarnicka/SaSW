@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listoveda – e-shop s izbovými rastlinami</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="logo">Listoveda</div>
+  <nav class="menu">
+    <span class="active" data-filter="vsetko">Izbové rastliny</span>
+    <span data-filter="kaktusy">Kaktusy a sukulenty</span>
+    <span data-filter="doplnky">Doplnky</span>
+  </nav>
+  <div class="cart">Košík: <strong id="cart-count">0</strong></div>
+</header>
+
+<section class="hero">
+  <h1>Izbové rastliny s rozumom</h1>
+  <p>Vyber si rastlinu, ktorá u teba naozaj prežije. Pri každej uvádzame overené
+     nároky na svetlo, teplotu aj veľkosť. Ak si nevieš vybrať, využi sprievodcu
+     výberom alebo sa opýtaj nášho rastlinkového poradcu vpravo dole.</p>
+</section>
+
+<section class="wizard">
+  <h2>Nájdi si svoju rastlinu</h2>
+  <p class="wizard-sub">Zadaj svoje podmienky a odporučíme ti rastliny, ktorým sa u teba bude dariť.</p>
+  <div class="wizard-form">
+    <label>Najnižšia teplota u teba v zime
+      <span class="w-row"><input id="w-teplota" type="number" value="18" min="-10" max="35"> °C</span>
+    </label>
+    <label>Svetlo, ktoré vieš ponúknuť
+      <select id="w-svetlo"><option value="">nezáleží</option></select>
+    </label>
+    <label>Maximálna veľkosť
+      <select id="w-vyska"><option value="">nezáleží</option></select>
+    </label>
+    <button id="w-run" type="button">Odporučiť</button>
+    <button id="w-reset" type="button" class="hidden">Zrušiť filter</button>
+  </div>
+  <p id="w-result" class="hidden"></p>
+</section>
+
+<main id="catalog" class="grid"></main>
+
+<button id="chat-toggle" title="Opýtaj sa poradcu">Poradca</button>
+
+<section id="chat-panel" class="hidden">
+  <div class="chat-header">
+    <span>Rastlinkový poradca</span>
+    <button id="chat-close" type="button">&times;</button>
+  </div>
+  <div id="chat">
+    <div class="message bot">Ahoj, som poradca obchodu Listoveda. Opýtaj sa ma čokoľvek
+      o rastlinách z ponuky alebo o starostlivosti o ne.</div>
+  </div>
+  <div id="chips"></div>
+  <div id="stav"></div>
+  <form id="form">
+    <input id="question" type="text" autocomplete="off" placeholder="Napíš otázku...">
+    <button id="send" type="submit">Poslať</button>
+  </form>
+</section>
+
+<footer>
+  Listoveda – semestrálny projekt (RAG nad ontológiou a PDF dokumentmi). Ceny sú ilustračné.
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

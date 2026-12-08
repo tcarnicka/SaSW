@@ -1,0 +1,2482 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451">
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R6qiZnk8OTkbxKRKMiwzEX"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R70PbIXDROZNfneFt7OuX57"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R7OmZe5XOUDsaQd8hL7auhr"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8s5ppNYQ6r2Mcm2v4jE5Y3"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R93pwD3Xbpb8cF4pm8pgs8"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R98dNcfZsasGBWcOWuTOn68"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9eKQq23o5I1GBX8MYyhDm4"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9iFhUSXAZA0YZwqSvHsfAG"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCDbiPp8nAyNgm0eDekIy0C"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCdZiAHQLss6oTRdfusWg6z"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDh6TLMo9o8uGwRoBfI51Fl"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RDzjro8IwhUUZSRWvFc59i6"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RZE3zAsK8Joq9X5lXV6b54"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RbtDJuzxPPyb0UUG3Lp0yO"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/Rn40pdGbUpfkre3SuhkM8W"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R7qMWr9NvVg0Hsi1fzNCvVq"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8HIRQaoH6o5hZABZdnaP8F"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8T7iX00nxKoZ5kS7cKZkZ"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8k1A9jDEuejZcx4on1OQIx"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R9Mo7EiSTDqm2CUNzEOTB8"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBVP0Xh385ZHTJ8kkowVn0Q"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCXZTKc0vbXoPfHwGGWhwRe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/R70PbIXDROZNfneFt7OuX57"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">20</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/R7OmZe5XOUDsaQd8hL7auhr"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">8</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">13</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/R8s5ppNYQ6r2Mcm2v4jE5Y3"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">50</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">100</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/R98dNcfZsasGBWcOWuTOn68"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">1</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">20</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/R9eKQq23o5I1GBX8MYyhDm4"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">17</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">25</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/R9iFhUSXAZA0YZwqSvHsfAG"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">13</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">17</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDh6TLMo9o8uGwRoBfI51Fl"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">100</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">200</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDzjro8IwhUUZSRWvFc59i6"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">0</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">8</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="http://webprotege.stanford.edu/Rn40pdGbUpfkre3SuhkM8W"/>
+        <ObjectIntersectionOf>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#minInclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">200</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+                <DatatypeRestriction>
+                    <Datatype abbreviatedIRI="xsd:integer"/>
+                    <FacetRestriction facet="http://www.w3.org/2001/XMLSchema#maxExclusive">
+                        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">500</Literal>
+                    </FacetRestriction>
+                </DatatypeRestriction>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R6qiZnk8OTkbxKRKMiwzEX"/>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R70PbIXDROZNfneFt7OuX57"/>
+        <Class IRI="http://webprotege.stanford.edu/RCDbiPp8nAyNgm0eDekIy0C"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        <Class IRI="http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8HIRQaoH6o5hZABZdnaP8F"/>
+            <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCXZTKc0vbXoPfHwGGWhwRe"/>
+            <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">65</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">16</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Spathiphyllum wallisii</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R7OmZe5XOUDsaQd8hL7auhr"/>
+        <Class IRI="http://webprotege.stanford.edu/RCdZiAHQLss6oTRdfusWg6z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9"/>
+        <Class IRI="http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8HIRQaoH6o5hZABZdnaP8F"/>
+            <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8s5ppNYQ6r2Mcm2v4jE5Y3"/>
+        <Class IRI="http://webprotege.stanford.edu/RCDbiPp8nAyNgm0eDekIy0C"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        <Class IRI="http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8HIRQaoH6o5hZABZdnaP8F"/>
+            <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R98dNcfZsasGBWcOWuTOn68"/>
+        <Class IRI="http://webprotege.stanford.edu/RCDbiPp8nAyNgm0eDekIy0C"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9eKQq23o5I1GBX8MYyhDm4"/>
+        <Class IRI="http://webprotege.stanford.edu/RCdZiAHQLss6oTRdfusWg6z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9iFhUSXAZA0YZwqSvHsfAG"/>
+        <Class IRI="http://webprotege.stanford.edu/RCdZiAHQLss6oTRdfusWg6z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Mammillaria zeilmanniana</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBVP0Xh385ZHTJ8kkowVn0Q"/>
+            <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">12</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Schlumbergera buckleyi</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R7qMWr9NvVg0Hsi1fzNCvVq"/>
+            <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">250</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Monstera deliciosa</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">100</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">7</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Crassula ovata</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCDbiPp8nAyNgm0eDekIy0C"/>
+        <Class IRI="http://webprotege.stanford.edu/R93pwD3Xbpb8cF4pm8pgs8"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">120</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">10</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Dracaena trifasciata</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8T7iX00nxKoZ5kS7cKZkZ"/>
+            <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8k1A9jDEuejZcx4on1OQIx"/>
+            <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R9Mo7EiSTDqm2CUNzEOTB8"/>
+            <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        <Class IRI="http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8k1A9jDEuejZcx4on1OQIx"/>
+            <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R9Mo7EiSTDqm2CUNzEOTB8"/>
+            <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">70</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">18</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Goeppertia orbifolia</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDh6TLMo9o8uGwRoBfI51Fl"/>
+        <Class IRI="http://webprotege.stanford.edu/RbtDJuzxPPyb0UUG3Lp0yO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        <Class IRI="http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8T7iX00nxKoZ5kS7cKZkZ"/>
+            <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8k1A9jDEuejZcx4on1OQIx"/>
+            <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8k1A9jDEuejZcx4on1OQIx"/>
+            <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDzjro8IwhUUZSRWvFc59i6"/>
+        <Class IRI="http://webprotege.stanford.edu/RCdZiAHQLss6oTRdfusWg6z"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+        <Class IRI="http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8HIRQaoH6o5hZABZdnaP8F"/>
+            <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RZE3zAsK8Joq9X5lXV6b54"/>
+        <Class IRI="http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RbtDJuzxPPyb0UUG3Lp0yO"/>
+        <Class IRI="http://webprotege.stanford.edu/R93pwD3Xbpb8cF4pm8pgs8"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh"/>
+        <Class IRI="http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R8k1A9jDEuejZcx4on1OQIx"/>
+            <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/Rn40pdGbUpfkre3SuhkM8W"/>
+        <Class IRI="http://webprotege.stanford.edu/RbtDJuzxPPyb0UUG3Lp0yO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R70PbIXDROZNfneFt7OuX57"/>
+        <Class IRI="http://webprotege.stanford.edu/R8s5ppNYQ6r2Mcm2v4jE5Y3"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R70PbIXDROZNfneFt7OuX57"/>
+        <Class IRI="http://webprotege.stanford.edu/R98dNcfZsasGBWcOWuTOn68"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        <Class IRI="http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R7OmZe5XOUDsaQd8hL7auhr"/>
+        <Class IRI="http://webprotege.stanford.edu/R9eKQq23o5I1GBX8MYyhDm4"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R7OmZe5XOUDsaQd8hL7auhr"/>
+        <Class IRI="http://webprotege.stanford.edu/R9iFhUSXAZA0YZwqSvHsfAG"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R7OmZe5XOUDsaQd8hL7auhr"/>
+        <Class IRI="http://webprotege.stanford.edu/RDzjro8IwhUUZSRWvFc59i6"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9"/>
+        <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9"/>
+        <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R8s5ppNYQ6r2Mcm2v4jE5Y3"/>
+        <Class IRI="http://webprotege.stanford.edu/R98dNcfZsasGBWcOWuTOn68"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R9eKQq23o5I1GBX8MYyhDm4"/>
+        <Class IRI="http://webprotege.stanford.edu/R9iFhUSXAZA0YZwqSvHsfAG"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R9eKQq23o5I1GBX8MYyhDm4"/>
+        <Class IRI="http://webprotege.stanford.edu/RDzjro8IwhUUZSRWvFc59i6"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/R9iFhUSXAZA0YZwqSvHsfAG"/>
+        <Class IRI="http://webprotege.stanford.edu/RDzjro8IwhUUZSRWvFc59i6"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl"/>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl"/>
+        <Class IRI="http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RCDbiPp8nAyNgm0eDekIy0C"/>
+        <Class IRI="http://webprotege.stanford.edu/RbtDJuzxPPyb0UUG3Lp0yO"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        <Class IRI="http://webprotege.stanford.edu/RZE3zAsK8Joq9X5lXV6b54"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        <Class IRI="http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+        <Class IRI="http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDh6TLMo9o8uGwRoBfI51Fl"/>
+        <Class IRI="http://webprotege.stanford.edu/Rn40pdGbUpfkre3SuhkM8W"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+        <Class IRI="http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        <Class IRI="http://webprotege.stanford.edu/RZE3zAsK8Joq9X5lXV6b54"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        <Class IRI="http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/RZE3zAsK8Joq9X5lXV6b54"/>
+        <Class IRI="http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+    </DisjointClasses>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R7qMWr9NvVg0Hsi1fzNCvVq"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8HIRQaoH6o5hZABZdnaP8F"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8T7iX00nxKoZ5kS7cKZkZ"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R8k1A9jDEuejZcx4on1OQIx"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R9Mo7EiSTDqm2CUNzEOTB8"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBVP0Xh385ZHTJ8kkowVn0Q"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCXZTKc0vbXoPfHwGGWhwRe"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R6qiZnk8OTkbxKRKMiwzEX</IRI>
+        <Literal>PopinavaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R70PbIXDROZNfneFt7OuX57</IRI>
+        <Literal>MalaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV</IRI>
+        <Literal>PriameSlnko</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT</IRI>
+        <Literal>Lopatkovec</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7OmZe5XOUDsaQd8hL7auhr</IRI>
+        <Literal>Mierna</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R7qMWr9NvVg0Hsi1fzNCvVq</IRI>
+        <Literal>kombinujeSaS</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8HIRQaoH6o5hZABZdnaP8F</IRI>
+        <Literal>vyhovujeRastline</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8T7iX00nxKoZ5kS7cKZkZ</IRI>
+        <Literal>preferujeSvetlo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9</IRI>
+        <Literal>Tien</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8k1A9jDEuejZcx4on1OQIx</IRI>
+        <Literal>maPriklad</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8s5ppNYQ6r2Mcm2v4jE5Y3</IRI>
+        <Literal>StrednaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs</IRI>
+        <Literal>Polotien</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R93pwD3Xbpb8cF4pm8pgs8</IRI>
+        <Literal>VelkostRastliny</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP</IRI>
+        <Literal>zahrnaTyp</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R98dNcfZsasGBWcOWuTOn68</IRI>
+        <Literal>Miniaturka</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9Mo7EiSTDqm2CUNzEOTB8</IRI>
+        <Literal>jeTypickyPreCelad</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9eKQq23o5I1GBX8MYyhDm4</IRI>
+        <Literal>Teplomilna</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9iFhUSXAZA0YZwqSvHsfAG</IRI>
+        <Literal>Izbova</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH</IRI>
+        <Literal>Mamilaria</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu</IRI>
+        <Literal>VianocnyKaktus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp</IRI>
+        <Literal>potrebujeSvetlo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9</IRI>
+        <Literal>jeTypu</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBVP0Xh385ZHTJ8kkowVn0Q</IRI>
+        <Literal>jePribuznaS</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD</IRI>
+        <Literal>Monstera</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg</IRI>
+        <Literal>Araceae</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB</IRI>
+        <Literal>Tucnolist</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCAXotHDsuir3IbS1ERXoOl</IRI>
+        <Literal>TypRastliny</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw</IRI>
+        <Literal>maxVyska</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCDbiPp8nAyNgm0eDekIy0C</IRI>
+        <Literal>NizkaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14</IRI>
+        <Literal>SvokrinJazyk</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l</IRI>
+        <Literal>patriDoCelade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCXZTKc0vbXoPfHwGGWhwRe</IRI>
+        <Literal>vyhovujeTypu</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B</IRI>
+        <Literal>Kaktus</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCdZiAHQLss6oTRdfusWg6z</IRI>
+        <Literal>TeplotnaNarocnost</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw</IRI>
+        <Literal>Sukulent</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM</IRI>
+        <Literal>minTeplota</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU</IRI>
+        <Literal>Crassulaceae</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO</IRI>
+        <Literal>Rastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW</IRI>
+        <Literal>Cactaceae</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1</IRI>
+        <Literal>Kalatea</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDh6TLMo9o8uGwRoBfI51Fl</IRI>
+        <Literal>VelkaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2</IRI>
+        <Literal>Celad</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa</IRI>
+        <Literal>ListovaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDx9vydWqcpg5aAPf7uXw1l</IRI>
+        <Literal>Svetlo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RDzjro8IwhUUZSRWvFc59i6</IRI>
+        <Literal>Otuzila</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI</IRI>
+        <Literal>RozptyleneSvetlo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RZE3zAsK8Joq9X5lXV6b54</IRI>
+        <Literal>Paprad</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RbtDJuzxPPyb0UUG3Lp0yO</IRI>
+        <Literal>VysokaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7</IRI>
+        <Literal>Asparagaceae</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt</IRI>
+        <Literal>latinskyNazov</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/Rj91xsVM8Grq5PpSa2tqWh</IRI>
+        <Literal>KvitnucaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq</IRI>
+        <Literal>obsahujeRastlinu</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/Rn40pdGbUpfkre3SuhkM8W</IRI>
+        <Literal>ObriaRastlina</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD</IRI>
+        <Literal>Marantaceae</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#crassulaceae1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#asparagaceae1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#marantaceae1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#priameSlnko1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tien1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#polotien1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#rozptyleneSvetlo1"/>
+    </Declaration>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R7595MBsJ8uGoFUc1VY8hpT"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R9noU2adWMtDaSVrWrhSrH"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R9rGb9xiPFFZ28EoUAp2Fuu"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RBgkAUFax8MMOPWHWSeOptD"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RC6zfm3UpFTtE2bDaBmeUvB"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RCI8RC41NuraHSyD5kWpj14"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RDcIEdFDFP56QAVE0VQeEo1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#crassulaceae1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/Rc7tWRlZIAbNblBGFdnGT7"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#asparagaceae1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RwMDMMBgczpl0PRFB5mnHD"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#marantaceae1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#priameSlnko1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R8gab1jLftD8f7wOm5HEJC9"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tien1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#polotien1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#rozptyleneSvetlo1"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tien1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#priameSlnko1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#rozptyleneSvetlo1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBVP0Xh385ZHTJ8kkowVn0Q"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#polotien1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/R7qMWr9NvVg0Hsi1fzNCvVq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#crassulaceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#priameSlnko1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#asparagaceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#rozptyleneSvetlo1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#marantaceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#polotien1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#crassulaceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#asparagaceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#marantaceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">65</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">16</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1"/>
+        <Literal>Spathiphyllum wallisii</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1"/>
+        <Literal>Mammillaria zeilmanniana</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">12</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1"/>
+        <Literal>Schlumbergera buckleyi</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">250</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1"/>
+        <Literal>Monstera deliciosa</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">100</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1"/>
+        <Literal>Crassula ovata</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">120</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1"/>
+        <Literal>Dracaena trifasciata</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">70</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">18</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1"/>
+        <Literal>Goeppertia orbifolia</Literal>
+    </DataPropertyAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#lopatkovec1</IRI>
+        <Literal>lopatkovec1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#mamilaria1</IRI>
+        <Literal>mamilaria1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#vianocnyKaktus1</IRI>
+        <Literal>vianocnyKaktus1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#monstera1</IRI>
+        <Literal>monstera1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tucnolist1</IRI>
+        <Literal>tucnolist1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#svokrinJazyk1</IRI>
+        <Literal>svokrinJazyk1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#kalatea1</IRI>
+        <Literal>kalatea1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1</IRI>
+        <Literal>araceae1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1</IRI>
+        <Literal>cactaceae1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#crassulaceae1</IRI>
+        <Literal>crassulaceae1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#asparagaceae1</IRI>
+        <Literal>asparagaceae1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#marantaceae1</IRI>
+        <Literal>marantaceae1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#priameSlnko1</IRI>
+        <Literal>priameSlnko1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#tien1</IRI>
+        <Literal>tien1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#polotien1</IRI>
+        <Literal>polotien1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#rozptyleneSvetlo1</IRI>
+        <Literal>rozptyleneSvetlo1</Literal>
+    </AnnotationAssertion>
+    <Declaration>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nephrolepidaceae"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/RTZHoyj0ah8NHWzluqp5SI"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RDsC6cZ49uICokeoNzydbpa"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">90</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Zamioculcas zamiifolia</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/R6qiZnk8OTkbxKRKMiwzEX"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">300</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">13</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Philodendron hederaceum</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RCfEvQjoYcsmApdPgifWRWw"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">7</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Echeveria elegans</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R73qhGcJ9v9z2w0KFEsZuiV"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RCbX4V4MAy58VY7DFvrb5B"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">60</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Opuntia microdasys</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        <Class IRI="http://webprotege.stanford.edu/RDMg5m8kDJE7cIdCywqCYbO"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+            <Class IRI="http://webprotege.stanford.edu/R8x8wQKQDUWtjJscf3JbwWs"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RBEyC0CiAnq55EylfXQLJK9"/>
+            <Class IRI="http://webprotege.stanford.edu/RZE3zAsK8Joq9X5lXV6b54"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        <ObjectAllValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+            <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nephrolepidaceae"/>
+        </ObjectAllValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">70</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+            <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">13</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        <DataHasValue>
+            <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+            <Literal>Nephrolepis exaltata</Literal>
+        </DataHasValue>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nephrolepidaceae"/>
+        <Class IRI="http://webprotege.stanford.edu/RDiU2nFLsSJJMSa02XQVtK2"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nephrolepidaceae"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/R955gp4n06LY9QSj8K6HNbP"/>
+            <Class IRI="http://webprotege.stanford.edu/RZE3zAsK8Joq9X5lXV6b54"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nephrolepidaceae"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RBvJQuQYNU6e0ePcHG7Atcg"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDFVioRUBfP9bpj1PMvXQDU"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="http://webprotege.stanford.edu/RDc0AAk3oO76s4XFfZ8dNHW"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+            <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nephrolepidaceae1"/>
+    </Declaration>
+    <ClassAssertion>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nephrolepidaceae"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nephrolepidaceae1"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#rozptyleneSvetlo1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#polotien1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#crassulaceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#priameSlnko1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#priameSlnko1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RCVPc501hQ44xheIwZXNL4l"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nephrolepidaceae1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/RBDCFztnnaPjE9M7DwQVuPp"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#polotien1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nephrolepidaceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#araceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#crassulaceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="http://webprotege.stanford.edu/Rl62K904Jew3zj3dSQyTUq"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#cactaceae1"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">90</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1"/>
+        <Literal>Zamioculcas zamiifolia</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">300</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">13</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1"/>
+        <Literal>Philodendron hederaceum</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">7</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1"/>
+        <Literal>Echeveria elegans</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">60</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1"/>
+        <Literal>Opuntia microdasys</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCCarIRjBDywlsaxczwxAOw"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">70</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/RCoRHjETR0GA1AktIiqlpnM"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#integer">13</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://webprotege.stanford.edu/Re1GT0HBIsEgLWN7nyZCKt"/>
+        <NamedIndividual IRI="urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1"/>
+        <Literal>Nephrolepis exaltata</Literal>
+    </DataPropertyAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Zamiokulkas</IRI>
+        <Literal>Zamiokulkas</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Filodendron</IRI>
+        <Literal>Filodendron</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Echeveria</IRI>
+        <Literal>Echeveria</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Opuncia</IRI>
+        <Literal>Opuncia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nefrolepka</IRI>
+        <Literal>Nefrolepka</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#Nephrolepidaceae</IRI>
+        <Literal>Nephrolepidaceae</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#zamiokulkas1</IRI>
+        <Literal>zamiokulkas1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#filodendron1</IRI>
+        <Literal>filodendron1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#echeveria1</IRI>
+        <Literal>echeveria1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#opuncia1</IRI>
+        <Literal>opuncia1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nefrolepka1</IRI>
+        <Literal>nefrolepka1</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>urn:webprotege:ontology:71f9126d-8c81-4293-8710-82b88d8c5451#nephrolepidaceae1</IRI>
+        <Literal>nephrolepidaceae1</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+

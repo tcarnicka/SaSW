@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+data/ontology_facts.txt
+data/plants.json
+data/chunks.json
+data/index.npz
