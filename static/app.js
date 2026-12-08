@@ -300,7 +300,7 @@ function openChat() {
   if (!stavLoaded) {
     stavLoaded = true;
     fetch("/api/stav").then(r => r.json()).then(s => {
-      stav.textContent = "Index: " + s.kusky_spolu + " kúskov (" + s.kusky_pdf +
+      stav.textContent = "Index: " + s.kusky_spolu + " chunks (" + s.kusky_pdf +
         " z " + s.pocet_pdf + " PDF, " + s.kusky_ontologia + " z ontológie), model " + s.chat_model;
     }).catch(() => {});
   }
